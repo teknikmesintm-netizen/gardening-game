@@ -1,8 +1,14 @@
 # Golden Sprout
 
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/teknikmesintm-netizen/gardening-game/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/teknikmesintm-netizen/gardening-game/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+
 A cozy gardening game that plays offline in a desktop browser. Plant, water
 and harvest through Spring, Summer, Autumn and Winter — and grow **300 coins
 by the end of Winter** to win the Harvest Festival.
+
+Built for the [make.fun bounty "Make the best gardening game"](https://make.fun/bounty/best-gardening-game-20261201-2200).
 
 ## How to play
 
